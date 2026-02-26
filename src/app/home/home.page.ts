@@ -12,17 +12,14 @@ import { Router } from '@angular/router';
 })
 export class HomePage {
 
-  pokemon:any = {
-    nome: null,
-    poder: null
-  };
+    projeto: any[] = [
+      {descricao:"tomar banho", local: "casa", hora_inicio: "19:00", hora_termino: "00:30", status:"espera"},
+      {descricao:"beber agua", local: "escola", hora_inicio: "18:30", hora_termino: "18:31", status:"espera"},
+      {descricao:"ir para escola", local: "escola", hora_inicio: "12:00", hora_termino: "13:00", status:"finish"},
+      {descricao:"ir embora da escola", local: "escola", hora_inicio: "18:30", hora_termino: "18:36", status:"espera"},
 
-  constructor( 
-    public crudService: CrudService
-  ){ }
+    ];
 
-  enviar() {
-    this.crudService.insert(this.pokemon, 'pokemons');
-  }
+   }
 
-}
+
