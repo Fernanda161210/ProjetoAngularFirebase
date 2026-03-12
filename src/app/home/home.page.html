@@ -1,6 +1,76 @@
 <ion-content [fullscreen]="true">
+    <!-- Menu Hamburguer-->
+    <ion-menu contentId="main-content">
+        <ion-header>
+            <ion-toolbar>
+                <ion-title>Configurar Perfil</ion-title>
+            </ion-toolbar>
+        </ion-header>
+        <ion-content class="ion-padding">
+            <ion-row>
+                <ion-col size="3">
+                    <ion-avatar>
+                        <img src="https://i.pinimg.com/736x/e9/f9/b5/e9f9b56524add62f5a1c2a150cd3023c.jpg"img>
+                    </ion-avatar>
+                </ion-col>
+                <ion-col size="9">
+                    <ion-item>
+                        <ion-label>
+                            Pessoinha
+                        </ion-label>
+                    </ion-item>
+                    <ion-item>
+                        <ion-label>
+                            @fulaninha
+                        </ion-label>
+                    </ion-item>
+                    <ion-item>
+                        <ion-label>
+                            Anafulaninha
+                        </ion-label>
+                    </ion-item>
+                </ion-col>
+            </ion-row>
+            <ion-row>
+                <ion-col size="12">
+                    
+                 <ion-item>
+                    <ion-label>Alterar Senha</ion-label>
+                    <ion-icon name="bag-outline"slot="start"></ion-icon>
+                 </ion-item>
+                 <ion-item>
 
-    <ion-button color="secondary">Teste</ion-button>
-    
-    
+                    <ion-label>Alterar tema</ion-label>
+                       <ion-icon name="color-wand-outline"slot="start"></ion-icon>
+                 </ion-item>
+
+                 <ion-item line="none">
+                <ion-label>Desconectar</ion-label>
+                    <ion-icon name="log-out-outline"slot="start"></ion-icon>
+                 </ion-item>
+
+                </ion-col>
+            </ion-row>
+        </ion-content>
+    </ion-menu>
+    <div class="ion-page" id="main-content">
+        <ion-header>
+            <ion-toolbar>
+                <ion-buttons slot="start">
+                    <ion-menu-button></ion-menu-button>
+                </ion-buttons>
+                <ion-title>Página Inicial</ion-title>
+            </ion-toolbar>
+        </ion-header>
+        <ion-content class="ion-padding">
+            
+        <ion-row>
+                <ion-col size="12">
+                    <ion-datetime></ion-datetime>
+                </ion-col>
+            </ion-row>
+            
+        </ion-content>
+    </div>
+
 </ion-content>
