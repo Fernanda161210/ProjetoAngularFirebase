@@ -10,19 +10,27 @@ import { Router } from '@angular/router';
   templateUrl: 'home.page.html',
   styleUrls: ['home.page.scss'],
 })
-export class HomePage {
+import { Component, AfterViewInit } from '@angular/core';
+import { ILivro } from './acervo.interface';
 
-  pokemon:any = {
-    nome: null,
-    poder: null
-  };
+@Component({
+  selector: 'app-home',
+  templateUrl: 'home.page.html',
+  styleUrls: ['home.page.scss'],
+})
+export class HomePage  {
+   veiculo: any = {
+    modelo: null,
+    marca: null,
+    cor: null
+   }
 
-  constructor( 
-    public crudService: CrudService
-  ){ }
+   concessionaria: any = [];
 
-  enviar() {
-    this.crudService.insert(this.pokemon, 'pokemons');
-  }
-
+   adicionar(){
+    this.concessionaria.push([{...this.veiculo}]);
+    console.log(this.concessionaria);
+   }
 }
+
+ 
